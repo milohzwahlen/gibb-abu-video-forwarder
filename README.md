@@ -1,11 +1,8 @@
 # Video-Weiterleitung
 
-Statische Seite für GitHub Pages, die sofort auf die Videodokumentation unserer Vertiefungsarbeit weiterleitet.
+- `/documentation/` → Dokumentations-Video (URL in `documentation/index.html`)
+- `/interview/` → Interview-Video (URL in `interview/index.html`)
+- `/` → Auswahl mit zwei Buttons
+- Unbekannte URLs → `404.html` leitet auf `/` weiter
 
-## Ziel ändern
-
-In `index.html` die Zeile mit `<meta http-equiv="refresh" content="0; url=...">` anpassen, committen, pushen. Nach ca. 1 Minute ist die neue Weiterleitung live – der QR-Code bleibt gleich.
-
-## Einrichten
-
-Repo → Settings → Pages → Source: *Deploy from a branch*, Branch `main`, Ordner `/ (root)`. URL: `https://milohzwahlen.github.io/gibb-abu-video-forwarder`
+URL ändern: in der jeweiligen Datei beide Vorkommen der YouTube-URL ersetzen, committen, pushen.
